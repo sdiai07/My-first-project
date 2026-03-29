@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1 class="logo">MyBrand</h1>
+            <nav>
+                <button id="loginBtn">Login</button>
+                <button id="registerBtn">Register</button>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-shapes">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <h2>Welcome to Our Platform</h2>
+            <p>Elegant, modern, and secure landing page demo</p>
+            <a href="#" class="cta-btn">Get Started</a>
+        </section>
+
+        <!-- Modal -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span id="closeModal" class="close">&times;</span>
+                <form id="authForm">
+                    <h3 id="formTitle">Login</h3>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                    <button type="submit" class="submit-btn">Submit</button>
+                    <p id="message" style="text-align:center; margin-top:10px; color:#bfa76f;"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
